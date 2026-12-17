@@ -1,8 +1,8 @@
-# Егор Казанцев
+[![Егор Казанцев · Веб-сервисы и автоматизация](assets/banner.png)](https://gios0201-ops.github.io/)
 
 Разрабатываю веб-сервисы и автоматизирую бизнес-процессы. Начинаю с того, как работает ваша команда. Вместе разбираем задачу, выбираем, что стоит автоматизировать, и проверяем решение на прототипе.
 
-**[Открыть портфолио](https://gios0201-ops.github.io/)** · [Написать в Telegram](https://t.me/KEgor_IT)
+**[Открыть портфолио](https://gios0201-ops.github.io/)** · [English](https://gios0201-ops.github.io/en/) · [Написать в Telegram](https://t.me/KEgor_IT)
 
 ## Как я работаю
 
@@ -14,10 +14,10 @@
 
 | Задача | Инструменты |
 | --- | --- |
-| Интерфейсы и Telegram Mini Apps | TypeScript, React, Vite, Telegram SDK |
-| Серверная часть и интеграции | Python, FastAPI, REST API |
-| Данные и отчётность | PostgreSQL, SQLAlchemy, Excel, ECharts |
-| Тестирование и запуск | pytest, Vitest, Playwright, Docker, GitHub Actions |
+| <img src="assets/ui.svg" width="21" alt="" align="absmiddle">  Интерфейсы и Telegram Mini Apps | TypeScript, React, Vite, Telegram SDK |
+| <img src="assets/api.svg" width="21" alt="" align="absmiddle">  Серверная часть и интеграции | Python, FastAPI, REST API |
+| <img src="assets/data.svg" width="21" alt="" align="absmiddle">  Данные и отчётность | PostgreSQL, SQLAlchemy, Excel, ECharts |
+| <img src="assets/quality.svg" width="21" alt="" align="absmiddle">  Тестирование и запуск | pytest, Vitest, Playwright, Docker, GitHub Actions |
 
 ## Обсудить задачу
 
