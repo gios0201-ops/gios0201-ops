@@ -1,16 +1,24 @@
-## Hi there 👋
+# Егор Казанцев
 
-<!--
-**gios0201-ops/gios0201-ops** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Разрабатываю веб-сервисы и автоматизирую бизнес-процессы. Начинаю с того, как работает ваша команда. Вместе разбираем задачу, выбираем, что стоит автоматизировать, и проверяем решение на прототипе.
 
-Here are some ideas to get you started:
+**[Открыть портфолио](https://gios0201-ops.github.io/)** · [Написать в Telegram](https://t.me/KEgor_IT)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Как я работаю
+
+1. **Разбираю процесс.** Прослеживаю путь от заявки до результата. Выясняю, где приходится переносить данные вручную, ждать согласования или искать информацию в нескольких системах.
+2. **Показываю прототип.** Беру один рабочий сценарий, чтобы команда могла проверить его до начала основной разработки.
+3. **Внедряю решение.** Подключаю нужные системы, настраиваю права доступа, проверяю ключевые сценарии и передаю инструкции.
+
+## Технологии
+
+| Задача | Инструменты |
+| --- | --- |
+| Интерфейсы и Telegram Mini Apps | TypeScript, React, Vite, Telegram SDK |
+| Серверная часть и интеграции | Python, FastAPI, REST API |
+| Данные и отчётность | PostgreSQL, SQLAlchemy, Excel, ECharts |
+| Тестирование и запуск | pytest, Vitest, Playwright, Docker, GitHub Actions |
+
+## Обсудить задачу
+
+Для первого разговора достаточно описать, как процесс устроен сейчас и что хочется изменить. [Мой Telegram — @KEgor_IT](https://t.me/KEgor_IT).
