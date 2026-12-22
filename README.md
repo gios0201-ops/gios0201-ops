@@ -1,24 +1,87 @@
 [![Егор Казанцев · Веб-сервисы и автоматизация](assets/banner.png)](https://gios0201-ops.github.io/)
 
-Разрабатываю веб-сервисы и автоматизирую бизнес-процессы. Начинаю с того, как работает ваша команда. Вместе разбираем задачу, выбираем, что стоит автоматизировать, и проверяем решение на прототипе.
+<p align="center">
+  <a href="https://gios0201-ops.github.io/"><b>Портфолио</b></a> &nbsp;·&nbsp; 
+  <a href="https://t.me/KEgor_IT"><b>Написать в Telegram</b></a> &nbsp;·&nbsp; 
+  <a href="https://gios0201-ops.github.io/en/">English</a>
+</p>
 
-**[Открыть портфолио](https://gios0201-ops.github.io/)** · [English](https://gios0201-ops.github.io/en/) · [Написать в Telegram](https://t.me/KEgor_IT)
+Меня зовут Егор. Я **Python-разработчик**. Создаю веб-сервисы для бизнеса, автоматизирую подготовку отчётов и обработку документов. В разработке использую ИИ-агентов Claude Code и Codex.
 
-## Как я работаю
+Люблю вести проект от идеи до запуска. Сначала разбираюсь, как люди решают задачу сейчас, где тратят время и какие данные приходится перепроверять вручную. Затем собираю прототип и проверяю его на примерах из повседневной работы.
 
-1. **Разбираю процесс.** Прослеживаю путь от заявки до результата. Выясняю, где приходится переносить данные вручную, ждать согласования или искать информацию в нескольких системах.
-2. **Показываю прототип.** Беру один рабочий сценарий, чтобы команда могла проверить его до начала основной разработки.
-3. **Внедряю решение.** Подключаю нужные системы, настраиваю права доступа, проверяю ключевые сценарии и передаю инструкции.
+## Избранные проекты
 
-## Технологии
+### <img src="assets/data.svg" width="22" alt="">  [Nova BI](https://github.com/gios0201-ops/business-intelligence-platform) · Управленческая отчётность
+
+Руководитель видит, где расходы превысили план, и может перейти от общей суммы к отдельной статье. В разделе «Лимиты» видно, сколько уже потратили и какой бюджет остался. Отчёт за выбранный период можно выгрузить в Excel.
+
+В открытом демо используются данные вымышленной компании за три года. В локальной версии доступны загрузка данных из Excel, проверка ошибок и работа с версиями бюджета.
+
+`Python` `FastAPI` `PostgreSQL` `SQLAlchemy` `React`
+
+**[Открыть демо](https://nova-bi.novelclout2.chatgpt.site/)** &nbsp;·&nbsp; [Исходный код](https://github.com/gios0201-ops/business-intelligence-platform) &nbsp;·&nbsp; [Сравнение плана и факта](https://github.com/gios0201-ops/business-intelligence-platform/blob/main/backend/app/services/calculations/plan_fact.py)
+
+<details>
+<summary>Посмотреть годовой отчёт</summary>
+
+[![Годовой отчёт Nova BI на демонстрационных данных](https://raw.githubusercontent.com/gios0201-ops/business-intelligence-platform/main/docs/dashboard.png)](https://nova-bi.novelclout2.chatgpt.site/)
+
+</details>
+
+### <img src="assets/api.svg" width="22" alt="">  [Private VLM](https://github.com/gios0201-ops/VLM-Private) · Анализ документов с ИИ
+
+Сервис извлекает текст из PDF, распознаёт сканы и отвечает на вопросы по документам. Например, можно загрузить предложение поставщика, уточнить размер аванса и срок гарантии, а затем сравнить условия с другим предложением.
+
+Распознанный текст сохраняется, поэтому при следующем вопросе не приходится заново обрабатывать скан. Для анализа можно использовать локальную модель через Ollama. При желании можно подключить DeepSeek через API.
+
+`Python` `FastAPI` `SQLite` `PyMuPDF` `Ollama`
+
+**[Код и запуск](https://github.com/gios0201-ops/VLM-Private)** &nbsp;·&nbsp; [Обработка документов](https://github.com/gios0201-ops/VLM-Private/blob/main/private_vlm_service/document_worker.py) &nbsp;·&nbsp; [Очередь запросов к модели](https://github.com/gios0201-ops/VLM-Private/blob/main/private_vlm_service/job_worker.py)
+
+<details>
+<summary>Проверить извлечение данных на примере поставки</summary>
+
+В репозитории есть [генератор тестовых PDF](https://github.com/gios0201-ops/VLM-Private/blob/main/scripts/generate_demo_pdfs.py). Создайте примеры, откройте в сервисе файл `02_data_extraction.pdf` и задайте вопрос.
+
+> Какой аванс нужно внести, когда оплачивается остаток и сколько действует гарантия?
+
+В исходном документе указан аванс 30%. Оставшиеся 70% оплачиваются после приёмки. Срок гарантии составляет 24 месяца.
+
+</details>
+
+### <img src="assets/ui.svg" width="22" alt="">  [Рост](https://github.com/gios0201-ops/telegram-fitness-mini-app) · Дневник тренировок в Telegram
+
+Мини-приложение для записи подходов, отслеживания прогресса и ведения дневника питания. Во время тренировки можно взять вес и количество повторений из прошлого подхода. Если переименовать упражнение, история сохранится.
+
+`TypeScript` `React` `Vite` `Telegram Mini Apps` `Playwright`
+
+**[Попробовать в браузере](https://gios0201-ops.github.io/telegram-fitness-mini-app/)** &nbsp;·&nbsp; [Исходный код](https://github.com/gios0201-ops/telegram-fitness-mini-app) &nbsp;·&nbsp; [Как хранится история](https://github.com/gios0201-ops/telegram-fitness-mini-app/blob/main/docs/training-compatibility.md)
+
+<details>
+<summary>Посмотреть экраны приложения</summary>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/gios0201-ops/telegram-fitness-mini-app/main/docs/screens/plan.png" width="31%" alt="План тренировки">
+  <img src="https://raw.githubusercontent.com/gios0201-ops/telegram-fitness-mini-app/main/docs/screens/exercise.png" width="31%" alt="Запись подхода">
+  <img src="https://raw.githubusercontent.com/gios0201-ops/telegram-fitness-mini-app/main/docs/screens/progress.png" width="31%" alt="График прогресса">
+</p>
+
+</details>
+
+## Технологии и инструменты
 
 | Задача | Инструменты |
 | --- | --- |
-| <img src="assets/ui.svg" width="21" alt="" align="absmiddle">  Интерфейсы и Telegram Mini Apps | TypeScript, React, Vite, Telegram SDK |
-| <img src="assets/api.svg" width="21" alt="" align="absmiddle">  Серверная часть и интеграции | Python, FastAPI, REST API |
-| <img src="assets/data.svg" width="21" alt="" align="absmiddle">  Данные и отчётность | PostgreSQL, SQLAlchemy, Excel, ECharts |
-| <img src="assets/quality.svg" width="21" alt="" align="absmiddle">  Тестирование и запуск | pytest, Vitest, Playwright, Docker, GitHub Actions |
+| Веб-сервисы и интеграции | Python, FastAPI, REST API, HTTPX |
+| Хранение данных и отчётность | PostgreSQL, SQLite, SQLAlchemy, Excel, openpyxl |
+| Работа с документами и ИИ | PyMuPDF, OCR, Ollama, DeepSeek API |
+| Интерфейсы | React, TypeScript, Vite, Telegram Mini Apps |
+| Разработка с ИИ | Claude Code, Codex |
+| Тестирование и запуск | pytest, Playwright, Vitest, Docker Compose, GitHub Actions |
 
-## Обсудить задачу
+## Обсудить проект
 
-Для первого разговора достаточно описать, как процесс устроен сейчас и что хочется изменить. [Мой Telegram — @KEgor_IT](https://t.me/KEgor_IT).
+Если команда каждую неделю собирает один и тот же отчёт или вручную переносит данные из документов в таблицы, расскажите, как это устроено сейчас. Разберём, с какого шага лучше начать автоматизацию.
+
+**[Написать в Telegram](https://t.me/KEgor_IT)** &nbsp;·&nbsp; [Описать задачу на сайте](https://gios0201-ops.github.io/)
