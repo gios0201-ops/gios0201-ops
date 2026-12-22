@@ -50,21 +50,26 @@
 
 </details>
 
-### <img src="assets/ui.svg" width="22" alt="">  [Рост](https://github.com/gios0201-ops/telegram-fitness-mini-app) · Дневник тренировок в Telegram
+### <img src="assets/ui.svg" width="22" alt="">  [РОСТ 2.0](https://github.com/gios0201-ops/telegram-fitness-mini-app) · Фитнес-приложение в Telegram
 
-Мини-приложение для записи подходов, отслеживания прогресса и ведения дневника питания. Во время тренировки можно взять вес и количество повторений из прошлого подхода. Если переименовать упражнение, история сохранится.
+[![РОСТ 2.0 — тренировки, питание и прогресс в Telegram](https://raw.githubusercontent.com/gios0201-ops/telegram-fitness-mini-app/main/docs/media/cover.webp)](https://t.me/rost_v2_beta_bot)
 
-`TypeScript` `React` `Vite` `Telegram Mini Apps` `Playwright`
+РОСТ 2.0 — комплексное фитнес-приложение в Telegram для планирования тренировок, ведения дневника питания и отслеживания физического прогресса. Поддерживает собственные тренировочные программы, импорт из документов и изображений, интерактивную карту мышц, 3D-демонстрацию упражнений и синхронизацию данных между устройствами.
 
-**[Попробовать в браузере](https://gios0201-ops.github.io/telegram-fitness-mini-app/)** &nbsp;·&nbsp; [Исходный код](https://github.com/gios0201-ops/telegram-fitness-mini-app) &nbsp;·&nbsp; [Как хранится история](https://github.com/gios0201-ops/telegram-fitness-mini-app/blob/main/docs/training-compatibility.md)
+Записи хранятся на устройстве и в облаке Telegram, поэтому отдельный сервер не нужен. Текст на фото программы распознаётся прямо на телефоне. Сейчас приложение в статусе бета.
+
+`TypeScript` `React` `Three.js` `IndexedDB` `Telegram Mini Apps` `tesseract.js` `Playwright`
+
+**[Открыть в Telegram](https://t.me/rost_v2_beta_bot)** &nbsp;·&nbsp; [Веб-версия](https://gios0201-ops.github.io/telegram-fitness-mini-app/v2/) &nbsp;·&nbsp; [Исходный код](https://github.com/gios0201-ops/telegram-fitness-mini-app)
 
 <details>
 <summary>Посмотреть экраны приложения</summary>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/gios0201-ops/telegram-fitness-mini-app/main/docs/screens/plan.png" width="31%" alt="План тренировки">
-  <img src="https://raw.githubusercontent.com/gios0201-ops/telegram-fitness-mini-app/main/docs/screens/exercise.png" width="31%" alt="Запись подхода">
-  <img src="https://raw.githubusercontent.com/gios0201-ops/telegram-fitness-mini-app/main/docs/screens/progress.png" width="31%" alt="График прогресса">
+  <img src="https://raw.githubusercontent.com/gios0201-ops/telegram-fitness-mini-app/main/docs/media/screens/dark/03-home.webp" width="24%" alt="Главная с тренировкой на сегодня">
+  <img src="https://raw.githubusercontent.com/gios0201-ops/telegram-fitness-mini-app/main/docs/media/screens/dark/06-workout.webp" width="24%" alt="Запись подхода во время тренировки">
+  <img src="https://raw.githubusercontent.com/gios0201-ops/telegram-fitness-mini-app/main/docs/media/screens/dark/10-technique-3d.webp" width="24%" alt="Техника упражнения в 3D">
+  <img src="https://raw.githubusercontent.com/gios0201-ops/telegram-fitness-mini-app/main/docs/media/screens/light/12-progress.webp" width="24%" alt="Графики прогресса">
 </p>
 
 </details>
@@ -76,7 +81,7 @@
 | Веб-сервисы и интеграции | Python, FastAPI, REST API, HTTPX |
 | Хранение данных и отчётность | PostgreSQL, SQLite, SQLAlchemy, Excel, openpyxl |
 | Работа с документами и ИИ | PyMuPDF, OCR, Ollama, DeepSeek API |
-| Интерфейсы | React, TypeScript, Vite, Telegram Mini Apps |
+| Интерфейсы | React, TypeScript, Vite, Telegram Mini Apps, Three.js |
 | Разработка с ИИ | Claude Code, Codex |
 | Тестирование и запуск | pytest, Playwright, Vitest, Docker Compose, GitHub Actions |
 
