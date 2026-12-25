@@ -12,6 +12,42 @@
 
 ## Избранные проекты
 
+### <img src="assets/quality.svg" width="22" alt="">  [DentalGuard](https://gios0201-ops.github.io/dentalguard/) · Контроль качества консультаций с ИИ
+
+[![DentalGuard — контроль качества консультаций с ИИ](assets/dentalguard/cover.jpg)](https://gios0201-ops.github.io/dentalguard/)
+
+Руководитель стоматологической клиники не может прослушать каждую консультацию. DentalGuard расшифровывает записи приёмов, находит фрагменты, которые стоит проверить, и показывает их сотруднику вместе с аудио и дословной цитатой. Распознавание речи и анализ выполняют локальные модели на сервере клиники, записи не уходят во внешние сервисы.
+
+Проверяющий исправляет расшифровку и подтверждает роли участников, после этого модель извлекает суммы, согласия и отказы. Предупреждения от правил и модели ждут решения сотрудника. Руководитель видит сводку за период, сравнивает клиники и кабинеты и выгружает отчёт в Excel.
+
+На синтетических записях распознавание идёт в 12 раз быстрее реального времени, на 18 размеченных консультациях нет ни одного ложного согласия пациента, реестр из 100 000 консультаций открывается за 0,3 секунды. Сервер, интерфейс и установку проверяют более 1000 автоматических тестов.
+
+`Python` `FastAPI` `PostgreSQL` `Next.js` `React` `faster-whisper` `Ollama` `Docker Compose` `Playwright`
+
+**[Страница проекта](https://gios0201-ops.github.io/dentalguard/)** &nbsp;·&nbsp; Демонстрационная версия. Исходный код закрыт
+
+<details>
+<summary>Посмотреть экраны приложения</summary>
+
+<p align="center">
+  <img src="assets/dentalguard/01-dashboard.jpg" width="49%" alt="Сводка руководителя">
+  <img src="assets/dentalguard/03-compare.jpg" width="49%" alt="Категории предупреждений и сравнение клиник">
+  <img src="assets/dentalguard/06-live-analysis.jpg" width="49%" alt="Анализ синтезированной записи локальными моделями">
+  <img src="assets/dentalguard/05-editor.jpg" width="49%" alt="Редактор расшифровки">
+  <img src="assets/dentalguard/07-alerts.jpg" width="49%" alt="Центр проверки предупреждений">
+  <img src="assets/dentalguard/08-users.jpg" width="49%" alt="Управление пользователями">
+</p>
+<p align="center">
+  <img src="assets/dentalguard/m1-dashboard.jpg" width="24%" alt="Сводка на телефоне">
+  <img src="assets/dentalguard/m2-compare.jpg" width="24%" alt="Сравнение клиник на телефоне">
+  <img src="assets/dentalguard/m3-editor.jpg" width="24%" alt="Редактор расшифровки на телефоне">
+  <img src="assets/dentalguard/m4-users.jpg" width="24%" alt="Пользователи на телефоне">
+</p>
+
+Все снимки сделаны с работающего приложения на синтетических данных. Экран с анализом аудио показывает результат локальных моделей на синтезированной записи. На остальных экранах демонстрационный набор двух вымышленных клиник, его тексты заданы сценарием.
+
+</details>
+
 ### <img src="assets/data.svg" width="22" alt="">  [Nova BI](https://github.com/gios0201-ops/business-intelligence-platform) · Управленческая отчётность
 
 Руководитель видит, где расходы превысили план, и может перейти от общей суммы к отдельной статье. В разделе «Лимиты» видно, сколько уже потратили и какой бюджет остался. Отчёт за выбранный период можно выгрузить в Excel.
@@ -71,42 +107,6 @@
   <img src="https://raw.githubusercontent.com/gios0201-ops/telegram-fitness-mini-app/main/docs/media/screens/dark/10-technique-3d.webp" width="24%" alt="Техника упражнения в 3D">
   <img src="https://raw.githubusercontent.com/gios0201-ops/telegram-fitness-mini-app/main/docs/media/screens/light/12-progress.webp" width="24%" alt="Графики прогресса">
 </p>
-
-</details>
-
-### <img src="assets/quality.svg" width="22" alt="">  [DentalGuard](https://gios0201-ops.github.io/dentalguard/) · Контроль качества консультаций с ИИ
-
-[![DentalGuard — контроль качества консультаций с ИИ](assets/dentalguard/cover.jpg)](https://gios0201-ops.github.io/dentalguard/)
-
-Руководитель стоматологической клиники не может прослушать каждую консультацию. DentalGuard расшифровывает записи приёмов, находит фрагменты, которые стоит проверить, и показывает их сотруднику вместе с аудио и дословной цитатой. Распознавание речи и анализ выполняют локальные модели на сервере клиники, записи не уходят во внешние сервисы.
-
-Проверяющий исправляет расшифровку и подтверждает роли участников, после этого модель извлекает суммы, согласия и отказы. Предупреждения от правил и модели ждут решения сотрудника. Руководитель видит сводку за период, сравнивает клиники и кабинеты и выгружает отчёт в Excel.
-
-На синтетических записях распознавание идёт в 12 раз быстрее реального времени, на 18 размеченных консультациях нет ни одного ложного согласия пациента, реестр из 100 000 консультаций открывается за 0,3 секунды. Сервер, интерфейс и установку проверяют более 1000 автоматических тестов.
-
-`Python` `FastAPI` `PostgreSQL` `Next.js` `React` `faster-whisper` `Ollama` `Docker Compose` `Playwright`
-
-**[Страница проекта](https://gios0201-ops.github.io/dentalguard/)** &nbsp;·&nbsp; Демонстрационная версия. Исходный код закрыт
-
-<details>
-<summary>Посмотреть экраны приложения</summary>
-
-<p align="center">
-  <img src="assets/dentalguard/01-dashboard.jpg" width="49%" alt="Сводка руководителя">
-  <img src="assets/dentalguard/03-compare.jpg" width="49%" alt="Категории предупреждений и сравнение клиник">
-  <img src="assets/dentalguard/06-live-analysis.jpg" width="49%" alt="Анализ синтезированной записи локальными моделями">
-  <img src="assets/dentalguard/05-editor.jpg" width="49%" alt="Редактор расшифровки">
-  <img src="assets/dentalguard/07-alerts.jpg" width="49%" alt="Центр проверки предупреждений">
-  <img src="assets/dentalguard/08-users.jpg" width="49%" alt="Управление пользователями">
-</p>
-<p align="center">
-  <img src="assets/dentalguard/m1-dashboard.jpg" width="24%" alt="Сводка на телефоне">
-  <img src="assets/dentalguard/m2-compare.jpg" width="24%" alt="Сравнение клиник на телефоне">
-  <img src="assets/dentalguard/m3-editor.jpg" width="24%" alt="Редактор расшифровки на телефоне">
-  <img src="assets/dentalguard/m4-users.jpg" width="24%" alt="Пользователи на телефоне">
-</p>
-
-Все снимки сделаны с работающего приложения на синтетических данных. Экран с анализом аудио показывает результат локальных моделей на синтезированной записи. На остальных экранах демонстрационный набор двух вымышленных клиник, его тексты заданы сценарием.
 
 </details>
 
